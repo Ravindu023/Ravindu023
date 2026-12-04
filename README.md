@@ -1,6 +1,6 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ravindu Rajapaksha</h1>
 
-<img src="https://pin.it/1wG23mFaR" alt="Banner" width="100%" />
+<img src="[https://pin.it/1wG23mFaR](https://www.pinterest.com/pin/1131529475151751887/)" alt="Banner" width="100%" />
 
 ## 📌 About Me
 - <em><em>✏️ Hey friends,
